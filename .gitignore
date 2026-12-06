@@ -1,0 +1,25 @@
+# Dependências do Node.js
+node_modules/
+
+# Variáveis de ambiente e dados sensíveis (senhas, tokens, URLs privadas)
+.env
+.env.*
+
+# Logs de execução e debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Arquivos de sistema operacional (macOS e Windows)
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários de editores / IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Relatórios e pastas de build/cobertura (caso evolua o projeto)
+coverage/
+dist/
